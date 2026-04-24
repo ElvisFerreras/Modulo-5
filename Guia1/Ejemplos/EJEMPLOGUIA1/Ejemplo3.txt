@@ -1,0 +1,3 @@
+Ejemplo 3 (Párrafos y Saltos - Pág. 50):
+
+Código: Uso de <p> para bloques de texto y <br> para saltos de línea.

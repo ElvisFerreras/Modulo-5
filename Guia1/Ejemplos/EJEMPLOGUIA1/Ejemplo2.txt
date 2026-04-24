@@ -1,0 +1,3 @@
+Ejemplo 2 (Etiquetas de Encabezado - Pág. 47):
+
+Código: Usa desde <h1> hasta <h6> para ver la jerarquía de tamaños.

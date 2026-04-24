@@ -1,0 +1,3 @@
+Ejemplo 6 (Listas - Pág. 57):
+
+Código: Uso de <ul> (desordenadas) y <ol> (ordenadas).

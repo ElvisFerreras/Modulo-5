@@ -1,0 +1,5 @@
+Ejemplo 1 (Estructura en VSC - Pág. 39):
+
+Objetivo: Usar el atajo ! + Tab en Visual Studio Code.
+
+Código: Es el esqueleto básico generado automáticamente.

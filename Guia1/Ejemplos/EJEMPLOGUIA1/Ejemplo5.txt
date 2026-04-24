@@ -1,0 +1,3 @@
+Ejemplo 5 (Enlaces e Imágenes - Pág. 52):
+
+Código: Uso de <a href="..."> y <img src="...">
